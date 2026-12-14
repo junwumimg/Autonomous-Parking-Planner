@@ -34,3 +34,11 @@
 ## 2026-12-14 · 栅格规划算法对照
 
 新增 benchmark.py、plot_benchmark.py 和测试。Astar.py 保留默认 Octile，增加可选启发函数及扩展统计。实跑 python benchmark.py --repeats 4 --out results/grid_comparison.csv 及 python plot_benchmark.py results/grid_comparison.csv。四种配置共 224 条记录通过，详见 [实验与限制](README.zh-CN.md#experiments)。回归测试 14 项全部通过。复跑参考地图 PNG 保存和困难平行场景绘图。后续区分唯一状态数与重复扩展，单独评估旧堆条目跳过策略。泊车消融仍待 D12。
+
+## 2026-12-14 · 多尺度规划扩展
+
+完成 B1–B6、城市有向路网、高密度停车场和局部泊车对照。新增 3 张 512² 栅格、9 张双排车辆 JSON 和一个不规则街区生成器。原有简单场景保留。命令、配置、失效分析及原始 CSV 见 [扩展报告](docs/extensions.md)。
+
+第一轮局部搜索漏检擦碰，保留粗采样记录，并缩小检测间距、加入搜索余量。第一轮大图点搜索穿过车辆细缝，现统一膨胀 4 格，封闭外围维护带。高密度 B3/B4 通过 9/9，B5/B6 通过 8/9。parallel_medium_filled 两组自适应搜索均超预算。建筑用于可视化，路网由独立的有向边定义。当前没有动态路况或闭环控制。
+
+完整 unittest 实跑 20 项，41.466 秒，全部通过。后续研究短步长回退、RS 连接、起点扰动和连续扫掠。

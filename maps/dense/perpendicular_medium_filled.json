@@ -1,0 +1,532 @@
+{
+  "id": "perpendicular_medium_filled",
+  "units": {
+    "distance": "m",
+    "angle": "deg"
+  },
+  "bounds": {
+    "x_min": -24,
+    "x_max": 24,
+    "y_min": -15.15,
+    "y_max": 3.25
+  },
+  "aisle": {
+    "x_min": -24,
+    "x_max": 24,
+    "y_min": -9.65,
+    "y_max": -2.75
+  },
+  "target_slot": {
+    "id": "P",
+    "center": [
+      0,
+      0
+    ],
+    "length": 5.5,
+    "width": 2.75,
+    "yaw": 90
+  },
+  "parking_heading": -90,
+  "obstacles": [
+    {
+      "id": "parked_vehicle_0",
+      "type": "parked_vehicle",
+      "center": [
+        -2.72,
+        0
+      ],
+      "length": 4.453363901317513,
+      "width": 1.8457374972041938,
+      "yaw": 91.12592644205485
+    },
+    {
+      "id": "parked_vehicle_1",
+      "type": "parked_vehicle",
+      "center": [
+        -5.44,
+        0
+      ],
+      "length": 4.436626897809304,
+      "width": 1.8248881294865775,
+      "yaw": 91.05332290600126
+    },
+    {
+      "id": "parked_vehicle_2",
+      "type": "parked_vehicle",
+      "center": [
+        -8.16,
+        0
+      ],
+      "length": 4.180376502056576,
+      "width": 1.8141835535681878,
+      "yaw": 89.86271801386115
+    },
+    {
+      "id": "parked_vehicle_3",
+      "type": "parked_vehicle",
+      "center": [
+        -10.88,
+        0
+      ],
+      "length": 4.2569812044353075,
+      "width": 1.7729487192839504,
+      "yaw": 89.18248483886444
+    },
+    {
+      "id": "parked_vehicle_4",
+      "type": "parked_vehicle",
+      "center": [
+        -13.600000000000001,
+        0
+      ],
+      "length": 4.545258569720847,
+      "width": 1.7611377242047135,
+      "yaw": 90.51783568059629
+    },
+    {
+      "id": "parked_vehicle_5",
+      "type": "parked_vehicle",
+      "center": [
+        -16.32,
+        0
+      ],
+      "length": 4.32764830364618,
+      "width": 1.8262578118145092,
+      "yaw": 90.48562193334928
+    },
+    {
+      "id": "parked_vehicle_6",
+      "type": "parked_vehicle",
+      "center": [
+        -19.04,
+        0
+      ],
+      "length": 4.123436103920359,
+      "width": 1.7296154378932793,
+      "yaw": 91.0688465448045
+    },
+    {
+      "id": "pillar_7",
+      "type": "pillar",
+      "center": [
+        -1.36,
+        3.0
+      ],
+      "length": 0.36,
+      "width": 0.36,
+      "yaw": 0
+    },
+    {
+      "id": "pillar_8",
+      "type": "pillar",
+      "center": [
+        -9.520000000000001,
+        3.0
+      ],
+      "length": 0.36,
+      "width": 0.36,
+      "yaw": 0
+    },
+    {
+      "id": "pillar_9",
+      "type": "pillar",
+      "center": [
+        -17.68,
+        3.0
+      ],
+      "length": 0.36,
+      "width": 0.36,
+      "yaw": 0
+    },
+    {
+      "id": "parked_vehicle_10",
+      "type": "parked_vehicle",
+      "center": [
+        2.72,
+        0
+      ],
+      "length": 4.212657692293516,
+      "width": 1.7849270315452788,
+      "yaw": 89.46231221005074
+    },
+    {
+      "id": "parked_vehicle_11",
+      "type": "parked_vehicle",
+      "center": [
+        5.44,
+        0
+      ],
+      "length": 4.235293831164805,
+      "width": 1.778667549191091,
+      "yaw": 89.15709562620798
+    },
+    {
+      "id": "parked_vehicle_12",
+      "type": "parked_vehicle",
+      "center": [
+        8.16,
+        0
+      ],
+      "length": 4.256753357551958,
+      "width": 1.8155408521632403,
+      "yaw": 91.18599256877964
+    },
+    {
+      "id": "parked_vehicle_13",
+      "type": "parked_vehicle",
+      "center": [
+        10.88,
+        0
+      ],
+      "length": 4.183363030192116,
+      "width": 1.8789014923983816,
+      "yaw": 90.68548524070619
+    },
+    {
+      "id": "parked_vehicle_14",
+      "type": "parked_vehicle",
+      "center": [
+        13.600000000000001,
+        0
+      ],
+      "length": 4.301664481423148,
+      "width": 1.8560712080506414,
+      "yaw": 90.86611698124723
+    },
+    {
+      "id": "parked_vehicle_15",
+      "type": "parked_vehicle",
+      "center": [
+        16.32,
+        0
+      ],
+      "length": 4.535226468620274,
+      "width": 1.7473541637700067,
+      "yaw": 90.47896255275266
+    },
+    {
+      "id": "parked_vehicle_16",
+      "type": "parked_vehicle",
+      "center": [
+        19.04,
+        0
+      ],
+      "length": 4.472982636365242,
+      "width": 1.8222691447230608,
+      "yaw": 90.89709864536941
+    },
+    {
+      "id": "pillar_17",
+      "type": "pillar",
+      "center": [
+        1.36,
+        3.0
+      ],
+      "length": 0.36,
+      "width": 0.36,
+      "yaw": 0
+    },
+    {
+      "id": "pillar_18",
+      "type": "pillar",
+      "center": [
+        9.520000000000001,
+        3.0
+      ],
+      "length": 0.36,
+      "width": 0.36,
+      "yaw": 0
+    },
+    {
+      "id": "pillar_19",
+      "type": "pillar",
+      "center": [
+        17.68,
+        3.0
+      ],
+      "length": 0.36,
+      "width": 0.36,
+      "yaw": 0
+    },
+    {
+      "id": "parked_vehicle_20",
+      "type": "parked_vehicle",
+      "center": [
+        -21.6,
+        -12.2
+      ],
+      "length": 4.64412731074816,
+      "width": 1.7417212181184887,
+      "yaw": 90.56233394975091
+    },
+    {
+      "id": "parked_vehicle_21",
+      "type": "parked_vehicle",
+      "center": [
+        -18.900000000000002,
+        -12.2
+      ],
+      "length": 4.250414040954789,
+      "width": 1.7402690093292836,
+      "yaw": 90.0156045569101
+    },
+    {
+      "id": "parked_vehicle_22",
+      "type": "parked_vehicle",
+      "center": [
+        -16.200000000000003,
+        -12.2
+      ],
+      "length": 4.363674580976907,
+      "width": 1.9146266939323209,
+      "yaw": 88.16221584174653
+    },
+    {
+      "id": "parked_vehicle_23",
+      "type": "parked_vehicle",
+      "center": [
+        -10.800000000000004,
+        -12.2
+      ],
+      "length": 4.239285017034076,
+      "width": 1.8780335472270213,
+      "yaw": 91.37083343216392
+    },
+    {
+      "id": "parked_vehicle_24",
+      "type": "parked_vehicle",
+      "center": [
+        -8.100000000000005,
+        -12.2
+      ],
+      "length": 4.103548021124576,
+      "width": 1.8703239734882355,
+      "yaw": 90.75760899373208
+    },
+    {
+      "id": "parked_vehicle_25",
+      "type": "parked_vehicle",
+      "center": [
+        -5.400000000000006,
+        -12.2
+      ],
+      "length": 4.533312305676619,
+      "width": 1.8330936877831747,
+      "yaw": 91.38139597766627
+    },
+    {
+      "id": "parked_vehicle_26",
+      "type": "parked_vehicle",
+      "center": [
+        -2.7000000000000064,
+        -12.2
+      ],
+      "length": 4.726868775012703,
+      "width": 1.7957040036749805,
+      "yaw": 88.39216356541714
+    },
+    {
+      "id": "parked_vehicle_27",
+      "type": "parked_vehicle",
+      "center": [
+        -7.105427357601002e-15,
+        -12.2
+      ],
+      "length": 4.769712578047358,
+      "width": 1.7603240927935364,
+      "yaw": 88.70688251296377
+    },
+    {
+      "id": "parked_vehicle_28",
+      "type": "parked_vehicle",
+      "center": [
+        2.699999999999992,
+        -12.2
+      ],
+      "length": 4.144691163546999,
+      "width": 1.811625595439294,
+      "yaw": 91.7873241152023
+    },
+    {
+      "id": "parked_vehicle_29",
+      "type": "parked_vehicle",
+      "center": [
+        5.3999999999999915,
+        -12.2
+      ],
+      "length": 4.629144225749547,
+      "width": 1.8061175792274782,
+      "yaw": 91.07971620152367
+    },
+    {
+      "id": "parked_vehicle_30",
+      "type": "parked_vehicle",
+      "center": [
+        8.09999999999999,
+        -12.2
+      ],
+      "length": 4.544298467010005,
+      "width": 1.9122651164275433,
+      "yaw": 91.37035340639336
+    },
+    {
+      "id": "parked_vehicle_31",
+      "type": "parked_vehicle",
+      "center": [
+        10.79999999999999,
+        -12.2
+      ],
+      "length": 4.4168166250634995,
+      "width": 1.894026952767864,
+      "yaw": 90.89100569289658
+    },
+    {
+      "id": "parked_vehicle_32",
+      "type": "parked_vehicle",
+      "center": [
+        16.19999999999999,
+        -12.2
+      ],
+      "length": 4.734253051018927,
+      "width": 1.7630717411651025,
+      "yaw": 89.268481705253
+    },
+    {
+      "id": "parked_vehicle_33",
+      "type": "parked_vehicle",
+      "center": [
+        18.899999999999984,
+        -12.2
+      ],
+      "length": 4.450306981217593,
+      "width": 1.7510250396851685,
+      "yaw": 88.57455848748259
+    },
+    {
+      "id": "parked_vehicle_34",
+      "type": "parked_vehicle",
+      "center": [
+        21.599999999999987,
+        -12.2
+      ],
+      "length": 4.430401574598923,
+      "width": 1.7797312269242742,
+      "yaw": 89.67555654729698
+    },
+    {
+      "id": "pillar_35",
+      "type": "pillar",
+      "center": [
+        -20.25,
+        -9.530000000000001
+      ],
+      "length": 0.4,
+      "width": 0.4,
+      "yaw": 0
+    },
+    {
+      "id": "pillar_36",
+      "type": "pillar",
+      "center": [
+        -12.15,
+        -9.530000000000001
+      ],
+      "length": 0.4,
+      "width": 0.4,
+      "yaw": 0
+    },
+    {
+      "id": "pillar_37",
+      "type": "pillar",
+      "center": [
+        -4.05,
+        -9.530000000000001
+      ],
+      "length": 0.4,
+      "width": 0.4,
+      "yaw": 0
+    },
+    {
+      "id": "pillar_38",
+      "type": "pillar",
+      "center": [
+        4.05,
+        -9.530000000000001
+      ],
+      "length": 0.4,
+      "width": 0.4,
+      "yaw": 0
+    },
+    {
+      "id": "pillar_39",
+      "type": "pillar",
+      "center": [
+        12.15,
+        -9.530000000000001
+      ],
+      "length": 0.4,
+      "width": 0.4,
+      "yaw": 0
+    },
+    {
+      "id": "pillar_40",
+      "type": "pillar",
+      "center": [
+        20.25,
+        -9.530000000000001
+      ],
+      "length": 0.4,
+      "width": 0.4,
+      "yaw": 0
+    },
+    {
+      "id": "pillar_41",
+      "type": "pillar",
+      "center": [
+        -22.9,
+        -3.1
+      ],
+      "length": 0.32,
+      "width": 0.32,
+      "yaw": 0
+    },
+    {
+      "id": "pillar_42",
+      "type": "pillar",
+      "center": [
+        -22.9,
+        -9.0
+      ],
+      "length": 0.32,
+      "width": 0.32,
+      "yaw": 0
+    },
+    {
+      "id": "pillar_43",
+      "type": "pillar",
+      "center": [
+        22.9,
+        -3.1
+      ],
+      "length": 0.32,
+      "width": 0.32,
+      "yaw": 0
+    },
+    {
+      "id": "pillar_44",
+      "type": "pillar",
+      "center": [
+        22.9,
+        -9.0
+      ],
+      "length": 0.32,
+      "width": 0.32,
+      "yaw": 0
+    }
+  ],
+  "start_rear_axle_pose": {
+    "x": 9.249742261192857,
+    "y": -6.299742261192858,
+    "yaw": 2
+  }
+}

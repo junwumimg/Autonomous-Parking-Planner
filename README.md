@@ -2,9 +2,25 @@
 
 [中文](README.zh-CN.md) · [Development](DEVELOPMENT.md) · [Roadmap](TASKS.md)
 
-Simulation research in progress. The current baseline covers grid search, a bicycle model, rectangular footprint checks and nine graded parking cases. The illustrated trajectories are constructed feasibility checks. Hybrid A* and closed-loop control are pending.
+Three independently tested simulations cover directed urban routing, grid and quadtree A* in large lots, and local Hybrid A* parking. Closed-loop control and integration across scales remain open.
 
-![Nine parking cases](maps/graded/overview.png)
+![Dense parking lots](results/lots.png)
+
+The hardest lot contains 570 parked vehicles and 79 posts. With a one-metre grid buffer, grid A* travelled 435.5 m and quadtree A* travelled 438.5 m. These are corridor routes without heading constraints.
+
+![Local Hybrid A* paths](results/filled.png)
+
+In nine dense local scenes, fixed steps passed 9/9 fine collision replays. Adaptive steps passed 8/9, exceeding the 1,200-expansion budget on the medium parallel case. [Raw results](results/filled.csv) · [Detailed report in Chinese](docs/extensions.md)
+
+![Directed road network](results/district.png)
+
+After setup, run the following from the repository root to regenerate the dense maps, local paths and district routes. These commands overwrite generated outputs.
+
+~~~sh
+python -m extensions.dense
+python -m extensions.dense_preview
+python -m extensions.district
+~~~
 
 Run from the repository root with Python and pip. OpenCV is optional for the separate PNP.py demo.
 
