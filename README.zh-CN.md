@@ -171,4 +171,4 @@ python plot_benchmark.py my_run.csv
 
 ## 源码与许可
 
-从 [车辆积分](parking/vehicle.py) 到 [场景检测](parking/scene.py)，再到 [地图构造与动作回放](parking/suite.py)，可沿这条顺序阅读。原参考地图复现 PythonRobotics 的示例，见 [上游 MIT 许可](third_party/PythonRobotics-LICENSE) 和 [贡献记录](DEVELOPMENT.md)。项目自身许可证待确认。
+从 [车辆积分](parking/vehicle.py) 到 [场景检测](parking/scene.py)，再到 [地图构造与动作回放](parking/suite.py)，可沿这条顺序阅读。原参考地图复现 PythonRobotics 的示例，见 [上游 MIT 许可](third_party/PythonRobotics-LICENSE) 和 [贡献记录](DEVELOPMENT.md)。项目采用 [Apache 2.0 许可证](LICENSE)。

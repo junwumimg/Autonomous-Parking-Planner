@@ -32,7 +32,7 @@ python -m parking.scene
 python visualize_map.py maps/graded/parallel_hard.json --save scene.png
 ~~~
 
-To regenerate the nine JSON files and their overview, run python -m parking.suite then python -m parking.preview. These overwrite generated files in maps/graded. See [third-party notice](third_party/PythonRobotics-LICENSE). Project license pending owner approval.
+To regenerate the nine JSON files and their overview, run python -m parking.suite then python -m parking.preview. These overwrite generated files in maps/graded. See [third-party notice](third_party/PythonRobotics-LICENSE). Project license: [Apache 2.0](LICENSE).
 
 ## Reproduce the grid comparison
 
