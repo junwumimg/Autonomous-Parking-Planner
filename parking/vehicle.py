@@ -54,5 +54,3 @@ def vehicle_corners(x, y, yaw):
     ])
 
     return local @ rotation.T + np.array([x, y])
-
-

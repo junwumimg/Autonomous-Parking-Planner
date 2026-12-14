@@ -74,4 +74,3 @@ class GridTests(unittest.TestCase):
                             x, y = np.array(path).T
                             self.assertFalse(grid[y, x].any())
                             self.assertTrue(np.all(abs(np.diff(x)) + abs(np.diff(y)) == 1))
-
