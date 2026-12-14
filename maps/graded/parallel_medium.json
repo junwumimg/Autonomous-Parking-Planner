@@ -1,0 +1,103 @@
+{
+  "id": "parallel_medium",
+  "units": {
+    "distance": "m",
+    "angle": "deg"
+  },
+  "bounds": {
+    "x_min": -18,
+    "x_max": 18,
+    "y_min": -6.575,
+    "y_max": 1.875
+  },
+  "aisle": {
+    "x_min": -18,
+    "x_max": 18,
+    "y_min": -6.175,
+    "y_max": -1.375
+  },
+  "target_slot": {
+    "id": "P",
+    "center": [
+      0,
+      0
+    ],
+    "length": 7.3,
+    "width": 2.75,
+    "yaw": 0
+  },
+  "parking_heading": 0,
+  "obstacles": [
+    {
+      "id": "curb",
+      "type": "wall",
+      "center": [
+        0,
+        1.625
+      ],
+      "length": 36,
+      "width": 0.3,
+      "yaw": 0
+    },
+    {
+      "id": "opposite",
+      "type": "wall",
+      "center": [
+        0,
+        -6.325
+      ],
+      "length": 36,
+      "width": 0.3,
+      "yaw": 0
+    },
+    {
+      "id": "neighbor_-2",
+      "type": "parked_vehicle",
+      "center": [
+        -12.6,
+        0
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 0
+    },
+    {
+      "id": "neighbor_-1",
+      "type": "parked_vehicle",
+      "center": [
+        -6.3,
+        0
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 0
+    },
+    {
+      "id": "neighbor_1",
+      "type": "parked_vehicle",
+      "center": [
+        6.3,
+        0
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 0
+    },
+    {
+      "id": "neighbor_2",
+      "type": "parked_vehicle",
+      "center": [
+        12.6,
+        0
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 0
+    }
+  ],
+  "start_rear_axle_pose": {
+    "x": 7.159650907160467,
+    "y": -3.500000000000001,
+    "yaw": 0.0
+  }
+}
