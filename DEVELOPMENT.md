@@ -30,3 +30,7 @@
 ## 2026-12-14 · 九张分级地图
 
 新增三类各三级，详见 README.zh-CN.md。首轮发现斜列困难起点撞对侧墙、平行中等回放碰前车。将斜列改为顺应倒入方向的 120° 轴线，按绝对投影计算深度，较窄平行场景采用先倒后进。python -m parking.suite 以不超过 0.025 m 的后轴步长回放，检查车身、边界、障碍互斥和最终入位。[采样数](results/graded.txt)。python -m unittest discover -s tests -v 复跑 11 项全部通过，16.647 秒。新增测试逐一读取九张落盘地图并复验。尚未验证规划器难度排序。
+
+## 2026-12-14 · 栅格规划算法对照
+
+新增 benchmark.py、plot_benchmark.py 和测试。Astar.py 保留默认 Octile，增加可选启发函数及扩展统计。实跑 python benchmark.py --repeats 4 --out results/grid_comparison.csv 及 python plot_benchmark.py results/grid_comparison.csv。四种配置共 224 条记录通过，详见 [实验与限制](README.zh-CN.md#experiments)。回归测试 14 项全部通过。复跑参考地图 PNG 保存和困难平行场景绘图。后续区分唯一状态数与重复扩展，单独评估旧堆条目跳过策略。泊车消融仍待 D12。

@@ -12,6 +12,11 @@ def distance(p1, p2):
     """计算两点之间的欧几里得距离"""
     return np.sqrt((p1[0] - p2[0]) ** 2 + (p1[1] - p2[1]) ** 2)
 
+def manhattan(p1, goal):
+    """Lower bound for unit-cost four-connected grids only."""
+    return abs(p1[0] - goal[0]) + abs(p1[1] - goal[1])
+
+
 def octile(p1, goal):
     """计算两点之间的八分距离（适用于8向移动的启发式函数）"""
     dx = abs(p1[0] - goal[0])
@@ -66,10 +71,12 @@ def expand_obstacles(occupancy_map, robot_radius):
     return counts > 0
 
 
-def A_star(start, goal, obstacles, grid_size, robot_radius, directions, *, occupancy_map=None):
+def A_star(start, goal, obstacles, grid_size, robot_radius, directions, *, occupancy_map=None, stats=None, heuristic=octile):
     """
     A* 路径规划，可传入按 [y, x] 索引的占用栅格，非零值表示障碍。
     """
+    if stats is not None:
+        stats["expanded"] = 0
     if occupancy_map is not None:
         occupancy_map = expand_obstacles(occupancy_map, robot_radius)
         if any(
@@ -88,7 +95,7 @@ def A_star(start, goal, obstacles, grid_size, robot_radius, directions, *, occup
     
     # 引入一个计数器作为 tie-breaker，防止 heapq 比较 numpy 数组或元组时报错
     counter = 0 
-    heapq.heappush(heap, (cost[start_tuple] + octile(start, goal), counter, start_tuple))
+    heapq.heappush(heap, (cost[start_tuple] + heuristic(start, goal), counter, start_tuple))
     
     while heap:
         # 弹出 f 值最小的节点
@@ -97,6 +104,8 @@ def A_star(start, goal, obstacles, grid_size, robot_radius, directions, *, occup
         if current_tuple == goal_tuple:
             break
             
+        if stats is not None:
+            stats["expanded"] += 1
         current_np = np.array(current_tuple)
         
         for direction in directions:
@@ -124,7 +133,7 @@ def A_star(start, goal, obstacles, grid_size, robot_radius, directions, *, occup
                 cost[new_point_tuple] = new_cost
                 parent[new_point_tuple] = current_tuple
                 counter += 1 # 计数器递增，确保 heapq 比较的唯一性
-                f_cost = new_cost + octile(new_point_np, goal)
+                f_cost = new_cost + heuristic(new_point_np, goal)
                 heapq.heappush(heap, (f_cost, counter, new_point_tuple))
                 
     # 如果终点没有被访问过（即无法到达），则返回空路径
@@ -134,10 +143,12 @@ def A_star(start, goal, obstacles, grid_size, robot_radius, directions, *, occup
     path = reconstruct_path(parent, goal_tuple)
     return path
 
-def Dijkstra(start, goal, obstacles, grid_size, robot_radius, directions, *, occupancy_map=None):
+def Dijkstra(start, goal, obstacles, grid_size, robot_radius, directions, *, occupancy_map=None, stats=None):
     """
     Dijkstra 路径规划，可传入按 [y, x] 索引的占用栅格，非零值表示障碍。
     """
+    if stats is not None:
+        stats["expanded"] = 0
     if occupancy_map is not None:
         occupancy_map = expand_obstacles(occupancy_map, robot_radius)
         if any(
@@ -165,6 +176,8 @@ def Dijkstra(start, goal, obstacles, grid_size, robot_radius, directions, *, occ
         if current_tuple == goal_tuple:
             break
             
+        if stats is not None:
+            stats["expanded"] += 1
         current_np = np.array(current_tuple)
         
         for direction in directions:
