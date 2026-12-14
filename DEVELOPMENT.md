@@ -1,0 +1,28 @@
+# 开发日志
+
+## 2026-12-14 · Phase 0 审查
+
+会话目录最初只有空的 work 和 outputs。桌面 Autonomous-Parking-Planner 与任务同名，包含匹配的算法和地图，故选作基线。根目录无 Git、依赖清单、项目许可证、CI 或独立测试。仅 references/PythonRobotics 有独立 Git。新仓库 main 的 ab4c47d 保存了原有五个顶层脚本、两份地图生成器、地图与预览，并附上游许可。原目录未改动。未导入缓存、旧 astar_results 或整个上游仓库。未设置远端，未发布。
+
+### 环境及运行
+
+- Windows，Git 2.55.0。python 指向不可用的 WindowsApps 别名，py -0p 无注册解释器。uv 管理的 Python 3.12.14 缺 NumPy 等包，Anaconda 3.9.13 未找到 cv2。
+- 选用 C:/micromamba/python.exe，Python 3.15.2，NumPy 2.5.5，Matplotlib 3.11.2，Pillow 13.0.0，OpenCV 5.0.0。使用 Agg 后端，未改全局依赖。此环境用 unittest，CI 的 Python 3.12 尚待验证。
+- 原版 Astar.py --no-show 实跑 6 张迷宫、8 张搜索图。两算法各 12 条可达、2 条不可达，28 项与 manifest 一致。详见 [原始输出](results/grid.txt)。--reference-map 八邻域各 48 步，步数不能代替加权距离。未运行随机大图或会重写地图的生成器。
+- vehicle_model_demo.py 输出 False 和 True，Agg 提示无法交互显示。visualize_map.py --save 成功，但导入 demo 时多打印 True。PNP.py 实跑重投影误差 0.3225348 px，输入为合成角点，不能作为实车精度。
+- 已有实现包括二维 A*、Dijkstra、积分图膨胀、栅格加载、合成地图、车辆四角、凸车位包含判断、静态绘图。PnP 独立于泊车流程。
+- 待完善项包括搜索循环重复、过期堆条目、车辆欧拉步进和导入副作用。旧 simulate2 忽略 total_distance 并重置航向，仅保留为历史示例，不参与验证。原地图无参考可行轨迹。
+- 缺失项包括项目自己的 Hybrid A*、RS、速度规划、双向跟踪、闭环、批量泊车实验、GIF、发布版本。参考仓库的实现不计入本项目。
+
+### 第三方与贡献
+
+桌面 references/PythonRobotics 为干净的 [ef64608](https://github.com/AtsushiSakai/PythonRobotics/tree/ef64608ceb0012f2a0b3d532fddc80243e807cfa)，[MIT 原文](third_party/PythonRobotics-LICENSE)。原 Astar.make_reference_map 标明复现上游示例。可对照 PathPlanning/HybridAStar、PathPlanning/ReedsSheppPath 和 PathTracking/pure_pursuit。当前未移植这三个模块。后续如引入源码，逐文件记录版本、作者、许可与改动。现有脚本的完整来源及项目授权需发布前确认。
+
+## 2026-12-14 · 车辆与几何
+
+本次新增工作包括从原演示提取模型和车身几何，替换恒转角积分，统一绘图与检测的后轴目标，增加 SAT、越界检测、自动化测试与 CI 配置。原始脚本见基线提交。默认地图重构前后 PNG 的 SHA-256 一致。车辆演示复跑仍为 False、True。
+
+[端点记录](results/endpoints.txt) 显示六个起点均无碰撞，六个目标均在位，只有 occupied_goal 撞 occupied_slot。其余五个目标仅通过静态检查。下一步验证整段运动，尤其是端点均空闲但中途擦碰的情况。
+
+后续每阶段追加日期、提交或配置、命令、原始结果、失败原因及下一步。任务状态见 [十四天计划](TASKS.md)。
+本地 python -m unittest discover -s tests -v 通过 10 项，用时 14.748 秒，含所有栅格路径合法性检查。

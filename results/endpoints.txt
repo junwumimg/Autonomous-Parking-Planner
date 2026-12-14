@@ -1,0 +1,6 @@
+angled_60 {'start': [], 'goal': [], 'inside': True}
+angled_garage {'start': [], 'goal': [], 'inside': True}
+narrow_garage {'start': [], 'goal': [], 'inside': True}
+occupied_goal {'start': [], 'goal': ['occupied_slot'], 'inside': True}
+parallel_curb {'start': [], 'goal': [], 'inside': True}
+perpendicular_garage {'start': [], 'goal': [], 'inside': True}

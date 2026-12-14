@@ -3,26 +3,10 @@ import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.patches import Polygon
 
-# Vehicle parameters
-L = 2.8
-WIDTH = 1.8
-LF = 3.3
-LB = 1.0
-MAX_STEER = np.deg2rad(30)
+from parking.vehicle import (
+    L, WIDTH, LF, LB, MAX_STEER, normalize_angle, move, vehicle_corners, is_park,
+)
 
-def normalize_angle(yaw):
-    return (yaw + np.pi) % (2 * np.pi) - np.pi
-
-
-def move(x, y, yaw, distance, steer):
-    x_new = x + distance * np.cos(yaw)
-    y_new = y + distance * np.sin(yaw)
-
-    yaw_new = normalize_angle(
-        yaw + distance * np.tan(steer) / L
-    )
-
-    return x_new, y_new, yaw_new
 
 def park_lot(x11, y11, x22, y22, x12=None, y12=None, x21=None, y21=None):
     """Draw a rectangular lot and return its four corners in perimeter order."""
@@ -60,39 +44,6 @@ def park_lot(x11, y11, x22, y22, x12=None, y12=None, x21=None, y21=None):
     outline = np.vstack((corners, corners[0]))
     plt.plot(outline[:, 0], outline[:, 1], "k-")
     return corners
-
-
-def is_park(x, y, yaw, lot, id=None):
-    """Check if the entire vehicle is inside or on the boundary of a park_lot."""
-    corners = vehicle_corners(x, y, yaw)
-    lot = np.asarray(lot, dtype=float)
-    edges = np.roll(lot, -1, axis=0) - lot
-    lengths = np.hypot(edges[:, 0], edges[:, 1])
-    normals = np.column_stack((-edges[:, 1], edges[:, 0])) / lengths[:, None]
-    offsets = corners[:, None, :] - lot
-    signed_distances = np.sum(offsets * normals, axis=2)
-
-    tolerance = 1e-8  # meters
-    return bool(np.all(signed_distances >= -tolerance) or
-                np.all(signed_distances <= tolerance))
-
-def vehicle_corners(x, y, yaw):
-    local = np.array([
-        [LF, WIDTH / 2],
-        [LF, -WIDTH / 2],
-        [-LB, -WIDTH / 2],
-        [-LB, WIDTH / 2]
-    ])
-
-    c = np.cos(yaw)
-    s = np.sin(yaw)
-
-    rotation = np.array([
-        [c, -s],
-        [s, c]
-    ])
-
-    return local @ rotation.T + np.array([x, y])
 
 
 def simulate(steer, direction, total_distance=10.0):
@@ -211,21 +162,22 @@ cases = [
     
 
 
-from math import cos, sin, radians
-import numpy as np
+if __name__ == "__main__":
+    from math import cos, sin, radians
+    import numpy as np
 
-center = np.array([5.0, 5.75])
-angle = radians(30)
-c, s = cos(angle), sin(angle)
+    center = np.array([5.0, 5.75])
+    angle = radians(30)
+    c, s = cos(angle), sin(angle)
 
-# 车头沿车位长轴。后轴在车身中心后方 1.15 m。
-rear = center - 1.15 * np.array([c, s])
-corners = vehicle_corners(rear[0], rear[1], angle)
+    # 车头沿车位长轴。后轴在车身中心后方 1.15 m。
+    rear = center - 1.15 * np.array([c, s])
+    corners = vehicle_corners(rear[0], rear[1], angle)
 
-# 把四个角投影到车位的长轴和宽轴上。
-dx, dy = (corners - center).T
-u = c * dx + s * dy
-v = -s * dx + c * dy
+    # 把四个角投影到车位的长轴和宽轴上。
+    dx, dy = (corners - center).T
+    u = c * dx + s * dy
+    v = -s * dx + c * dy
 
-inside = (abs(u) <= 2.25) & (abs(v) <= 1.25)
-print(inside.all())  # True
+    inside = (abs(u) <= 2.25) & (abs(v) <= 1.25)
+    print(inside.all())  # True

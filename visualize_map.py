@@ -7,14 +7,8 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Polygon, Rectangle
 import numpy as np
 
-from vehicle_model_demo import LB, LF, vehicle_corners
-
-
-def rectangle_corners(center, length, width, yaw):
-    forward = np.array([np.cos(yaw), np.sin(yaw)])
-    left = np.array([-forward[1], forward[0]])
-    signs = np.array([[1, 1], [1, -1], [-1, -1], [-1, 1]])
-    return center + signs[:, :1] * length / 2 * forward + signs[:, 1:] * width / 2 * left
+from parking.vehicle import vehicle_corners
+from parking.scene import rectangle_corners, goal_pose
 
 
 def plot_scene(scene):
@@ -48,8 +42,8 @@ def plot_scene(scene):
         shown.add(kind)
 
     start = scene["start_rear_axle_pose"]
-    goal_yaw = np.deg2rad(scene["parking_heading"])
-    goal = center - (LF - LB) / 2 * np.array([np.cos(goal_yaw), np.sin(goal_yaw)])
+    gx, gy, goal_yaw = goal_pose(scene)
+    goal = np.array([gx, gy])
     poses = [
         (np.array([start["x"], start["y"]]), np.deg2rad(start["yaw"]), "#2354a4", "Start"),
         (goal, goal_yaw, "#187350", "Goal"),
