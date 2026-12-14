@@ -1,5 +1,7 @@
 # Planning maps
 
+**English** · [简体中文](README.zh-CN.md) · [Project home](../README.md)
+
 These are deterministic synthetic scenarios for algorithm experiments.
 
 ## Grid search
@@ -37,3 +39,18 @@ distance. Solvable cases use the farthest cell by four-neighbor BFS distance
 from the start. split_maze has a full dividing wall and no path.
 
     python maps/build_mazes.py
+
+## Graded and dense scenes
+
+- The nine JSON files in graded cover perpendicular, angled and parallel bays at three levels each. The overview shows constructed geometry checks.
+- The nine JSON files in dense contain two rows of cars and small posts. Three additional 512 × 512 NumPy rasters use 0.25 m cells. Zero is free and one is occupied. Apply the experiment's obstacle inflation after loading.
+- The [experiment report](../docs/extensions.en.md) distinguishes constructed replays, corridor searches and Hybrid A* plans.
+
+Run these commands from the repository root. They replace generated maps, previews and results. Save custom variants separately.
+
+~~~sh
+python -m parking.suite
+python -m parking.preview
+python -m extensions.dense
+python -m extensions.dense_preview
+~~~

@@ -1,5 +1,7 @@
 # 十四天计划 · 2026 年 12 月
 
+[English](TASKS.en.md) · **简体中文** · [项目首页](README.zh-CN.md)
+
 日期为目标，勾选表示已有运行证据。每天结束时更新 DEVELOPMENT.md。
 
 - [x] D1 12/14 审查、Git 基线、运行四个入口，对照 28 项 BFS 结果。

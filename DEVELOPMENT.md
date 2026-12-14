@@ -1,5 +1,7 @@
 # 开发日志
 
+[English](DEVELOPMENT.en.md) · **简体中文** · [项目首页](README.zh-CN.md) · [路线图](TASKS.md)
+
 ## 2026-12-14 · Phase 0 审查
 
 会话目录最初只有空的 work 和 outputs。桌面 Autonomous-Parking-Planner 与任务同名，包含匹配的算法和地图，故选作基线。根目录无 Git、依赖清单、项目许可证、CI 或独立测试。仅 references/PythonRobotics 有独立 Git。新仓库 main 的 ab4c47d 保存了原有五个顶层脚本、两份地图生成器、地图与预览，并附上游许可。原目录未改动。未导入缓存、旧 astar_results 或整个上游仓库。未设置远端，未发布。
@@ -42,3 +44,7 @@
 第一轮局部搜索漏检擦碰，保留粗采样记录，并缩小检测间距、加入搜索余量。第一轮大图点搜索穿过车辆细缝，现统一膨胀 4 格，封闭外围维护带。高密度 B3/B4 通过 9/9，B5/B6 通过 8/9。parallel_medium_filled 两组自适应搜索均超预算。建筑用于可视化，路网由独立的有向边定义。当前没有动态路况或闭环控制。
 
 完整 unittest 实跑 20 项，41.466 秒，全部通过。后续研究短步长回退、RS 连接、起点扰动和连续扫掠。
+
+## 2026-12-14 · 公开仓库与双语文档
+
+合并远端 Apache 2.0 许可证，保留上游 MIT 声明。首次 CI 失败。地图浮点值比较改用 1e-10 绝对容差并更新工作流诊断后，[bae8012 云端测试](https://github.com/junwumimg/Autonomous-Parking-Planner/actions/runs/49256843096) 在 Python 3.12 通过。首页、扩展实验、车辆原理、地图、开发日志与路线图均提供英文和简体中文版本。

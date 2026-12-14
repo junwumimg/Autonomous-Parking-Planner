@@ -1,6 +1,8 @@
 # 自动泊车规划与控制仿真
 
-[English](README.md) · [直接看对比实验](#experiments) · [车辆模型推导](docs/model.md) · [开发日志](DEVELOPMENT.md) · [路线图](TASKS.md)
+[English](README.md) · **简体中文**
+
+[栅格实验](#experiments) · [泊车与路网实验](docs/extensions.md) · [车辆模型](docs/model.md) · [地图说明](maps/README.zh-CN.md) · [开发日志](DEVELOPMENT.md) · [路线图](TASKS.md)
 
 **一条最短路，汽车能开过去吗？** 这个项目把问题拆成三步。先用栅格搜索找到绕过障碍的路线，再考虑车辆能否按有限转角驶入车位，最后检查控制器能否跟住路线并停稳。
 
@@ -39,7 +41,7 @@ python -m extensions.district
 
 ### 1. 配置环境
 
-进入仓库根目录，确认能看到 Astar.py 和 maps。以下命令在 Windows PowerShell 中运行。需要安装带 pip 的 Python，建议使用 3.12 或更新版本。
+进入仓库根目录，确认能看到 Astar.py 和 maps。以下命令在 Windows PowerShell 中运行。独立的 PNP.py 示例另需 OpenCV。需要安装带 pip 的 Python，建议使用 3.12 或更新版本。
 
 ~~~powershell
 python -m venv .venv
