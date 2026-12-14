@@ -1,0 +1,104 @@
+[
+  {
+    "id": "deep_backtrack",
+    "file": "deep_backtrack.txt",
+    "width": 241,
+    "height": 181,
+    "seed": 41,
+    "start": [
+      1,
+      1
+    ],
+    "goal": [
+      183,
+      177
+    ],
+    "bfs_4_steps": 7770,
+    "reachable_free_cells": 21599
+  },
+  {
+    "id": "long_detours",
+    "file": "long_detours.txt",
+    "width": 321,
+    "height": 241,
+    "seed": 47,
+    "start": [
+      1,
+      1
+    ],
+    "goal": [
+      183,
+      181
+    ],
+    "bfs_4_steps": 13158,
+    "reachable_free_cells": 38399
+  },
+  {
+    "id": "sparse_loops",
+    "file": "sparse_loops.txt",
+    "width": 321,
+    "height": 241,
+    "seed": 53,
+    "start": [
+      1,
+      1
+    ],
+    "goal": [
+      91,
+      71
+    ],
+    "bfs_4_steps": 8876,
+    "reachable_free_cells": 38474
+  },
+  {
+    "id": "braided_routes",
+    "file": "braided_routes.txt",
+    "width": 361,
+    "height": 261,
+    "seed": 59,
+    "start": [
+      1,
+      1
+    ],
+    "goal": [
+      351,
+      241
+    ],
+    "bfs_4_steps": 1222,
+    "reachable_free_cells": 47838
+  },
+  {
+    "id": "large_branching",
+    "file": "large_branching.txt",
+    "width": 481,
+    "height": 321,
+    "seed": 61,
+    "start": [
+      1,
+      1
+    ],
+    "goal": [
+      455,
+      35
+    ],
+    "bfs_4_steps": 10884,
+    "reachable_free_cells": 76837
+  },
+  {
+    "id": "split_maze",
+    "file": "split_maze.txt",
+    "width": 321,
+    "height": 241,
+    "seed": 67,
+    "start": [
+      1,
+      1
+    ],
+    "goal": [
+      319,
+      239
+    ],
+    "bfs_4_steps": null,
+    "reachable_free_cells": 17853
+  }
+]

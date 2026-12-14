@@ -1,0 +1,235 @@
+{
+  "id": "angled_garage",
+  "units": {
+    "distance": "m",
+    "angle": "deg"
+  },
+  "bounds": {
+    "x_min": 0,
+    "x_max": 72,
+    "y_min": 12,
+    "y_max": 36
+  },
+  "aisle": {
+    "x_min": 2,
+    "x_max": 70,
+    "y_min": 17,
+    "y_max": 26
+  },
+  "start_rear_axle_pose": {
+    "x": 8,
+    "y": 20,
+    "yaw": 0
+  },
+  "target_slot": {
+    "id": "P02",
+    "center": [
+      38,
+      30
+    ],
+    "length": 5.4,
+    "width": 2.7,
+    "yaw": 60
+  },
+  "parking_heading": -120,
+  "obstacles": [
+    {
+      "id": "north_wall",
+      "type": "wall",
+      "center": [
+        36,
+        35
+      ],
+      "length": 68,
+      "width": 0.5,
+      "yaw": 0
+    },
+    {
+      "id": "west_wall",
+      "type": "wall",
+      "center": [
+        2,
+        24
+      ],
+      "length": 0.5,
+      "width": 22,
+      "yaw": 0
+    },
+    {
+      "id": "east_wall",
+      "type": "wall",
+      "center": [
+        70,
+        24
+      ],
+      "length": 0.5,
+      "width": 22,
+      "yaw": 0
+    },
+    {
+      "id": "island",
+      "type": "island",
+      "center": [
+        47,
+        15
+      ],
+      "length": 16,
+      "width": 2,
+      "yaw": 0
+    },
+    {
+      "id": "column",
+      "type": "pillar",
+      "center": [
+        24,
+        23
+      ],
+      "length": 1,
+      "width": 1,
+      "yaw": 0
+    },
+    {
+      "id": "car_0",
+      "type": "parked_vehicle",
+      "center": [
+        8,
+        30
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 60
+    },
+    {
+      "id": "car_1",
+      "type": "parked_vehicle",
+      "center": [
+        12,
+        30
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 60
+    },
+    {
+      "id": "car_2",
+      "type": "parked_vehicle",
+      "center": [
+        16,
+        30
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 60
+    },
+    {
+      "id": "car_3",
+      "type": "parked_vehicle",
+      "center": [
+        20,
+        30
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 60
+    },
+    {
+      "id": "car_4",
+      "type": "parked_vehicle",
+      "center": [
+        24,
+        30
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 60
+    },
+    {
+      "id": "car_5",
+      "type": "parked_vehicle",
+      "center": [
+        28,
+        30
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 60
+    },
+    {
+      "id": "car_6",
+      "type": "parked_vehicle",
+      "center": [
+        32,
+        30
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 60
+    },
+    {
+      "id": "car_9",
+      "type": "parked_vehicle",
+      "center": [
+        44,
+        30
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 60
+    },
+    {
+      "id": "car_10",
+      "type": "parked_vehicle",
+      "center": [
+        48,
+        30
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 60
+    },
+    {
+      "id": "car_11",
+      "type": "parked_vehicle",
+      "center": [
+        52,
+        30
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 60
+    },
+    {
+      "id": "car_12",
+      "type": "parked_vehicle",
+      "center": [
+        56,
+        30
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 60
+    },
+    {
+      "id": "car_13",
+      "type": "parked_vehicle",
+      "center": [
+        60,
+        30
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 60
+    },
+    {
+      "id": "car_14",
+      "type": "parked_vehicle",
+      "center": [
+        64,
+        30
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 60
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "warehouse",
+    "file": "warehouse.txt",
+    "width": 240,
+    "height": 160,
+    "start": [
+      4,
+      4
+    ],
+    "goal": [
+      235,
+      155
+    ],
+    "bfs_4_steps": 382
+  },
+  {
+    "id": "city_blocks",
+    "file": "city_blocks.txt",
+    "width": 320,
+    "height": 220,
+    "start": [
+      4,
+      4
+    ],
+    "goal": [
+      315,
+      215
+    ],
+    "bfs_4_steps": 522
+  },
+  {
+    "id": "alternating_gates",
+    "file": "alternating_gates.txt",
+    "width": 220,
+    "height": 140,
+    "start": [
+      4,
+      4
+    ],
+    "goal": [
+      215,
+      135
+    ],
+    "bfs_4_steps": 1102
+  },
+  {
+    "id": "rooms",
+    "file": "rooms.txt",
+    "width": 240,
+    "height": 180,
+    "start": [
+      4,
+      4
+    ],
+    "goal": [
+      235,
+      175
+    ],
+    "bfs_4_steps": 402
+  },
+  {
+    "id": "sealed_rooms",
+    "file": "sealed_rooms.txt",
+    "width": 240,
+    "height": 180,
+    "start": [
+      4,
+      4
+    ],
+    "goal": [
+      235,
+      175
+    ],
+    "bfs_4_steps": null
+  },
+  {
+    "id": "island_field",
+    "file": "island_field.txt",
+    "width": 260,
+    "height": 180,
+    "start": [
+      4,
+      4
+    ],
+    "goal": [
+      255,
+      175
+    ],
+    "bfs_4_steps": 422
+  },
+  {
+    "id": "river_crossings",
+    "file": "river_crossings.txt",
+    "width": 300,
+    "height": 200,
+    "start": [
+      4,
+      4
+    ],
+    "goal": [
+      295,
+      195
+    ],
+    "bfs_4_steps": 482
+  },
+  {
+    "id": "clutter",
+    "file": "clutter.txt",
+    "width": 280,
+    "height": 200,
+    "start": [
+      4,
+      4
+    ],
+    "goal": [
+      275,
+      195
+    ],
+    "bfs_4_steps": 462
+  }
+]

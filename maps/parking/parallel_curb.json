@@ -1,0 +1,169 @@
+{
+  "id": "parallel_curb",
+  "units": {
+    "distance": "m",
+    "angle": "deg"
+  },
+  "bounds": {
+    "x_min": 0,
+    "x_max": 72,
+    "y_min": 12,
+    "y_max": 36
+  },
+  "aisle": {
+    "x_min": 2,
+    "x_max": 70,
+    "y_min": 17,
+    "y_max": 28
+  },
+  "start_rear_axle_pose": {
+    "x": 8,
+    "y": 20,
+    "yaw": 0
+  },
+  "target_slot": {
+    "id": "P02",
+    "center": [
+      38,
+      30
+    ],
+    "length": 6.4,
+    "width": 2.7,
+    "yaw": 0
+  },
+  "parking_heading": -180,
+  "obstacles": [
+    {
+      "id": "north_wall",
+      "type": "wall",
+      "center": [
+        36,
+        35
+      ],
+      "length": 68,
+      "width": 0.5,
+      "yaw": 0
+    },
+    {
+      "id": "west_wall",
+      "type": "wall",
+      "center": [
+        2,
+        24
+      ],
+      "length": 0.5,
+      "width": 22,
+      "yaw": 0
+    },
+    {
+      "id": "east_wall",
+      "type": "wall",
+      "center": [
+        70,
+        24
+      ],
+      "length": 0.5,
+      "width": 22,
+      "yaw": 0
+    },
+    {
+      "id": "island",
+      "type": "island",
+      "center": [
+        47,
+        15
+      ],
+      "length": 16,
+      "width": 2,
+      "yaw": 0
+    },
+    {
+      "id": "column",
+      "type": "pillar",
+      "center": [
+        19,
+        23
+      ],
+      "length": 1,
+      "width": 1,
+      "yaw": 0
+    },
+    {
+      "id": "car_0",
+      "type": "parked_vehicle",
+      "center": [
+        8,
+        30
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 0
+    },
+    {
+      "id": "car_1",
+      "type": "parked_vehicle",
+      "center": [
+        15,
+        30
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 0
+    },
+    {
+      "id": "car_2",
+      "type": "parked_vehicle",
+      "center": [
+        22,
+        30
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 0
+    },
+    {
+      "id": "car_3",
+      "type": "parked_vehicle",
+      "center": [
+        29,
+        30
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 0
+    },
+    {
+      "id": "car_6",
+      "type": "parked_vehicle",
+      "center": [
+        50,
+        30
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 0
+    },
+    {
+      "id": "car_7",
+      "type": "parked_vehicle",
+      "center": [
+        57,
+        30
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 0
+    },
+    {
+      "id": "car_8",
+      "type": "parked_vehicle",
+      "center": [
+        64,
+        30
+      ],
+      "length": 4.3,
+      "width": 1.8,
+      "yaw": 0
+    }
+  ]
+}
