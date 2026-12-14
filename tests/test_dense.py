@@ -1,4 +1,6 @@
 import unittest
+
+from scene_checks import assert_scene_equal
 import json
 import csv
 from pathlib import Path
@@ -17,7 +19,7 @@ class DenseTests(unittest.TestCase):
                 scene = garage(kind, level)
                 self.assertGreater(len(scene["obstacles"]), 30)
                 saved = json.loads((ROOT/(scene["id"]+".json")).read_text(encoding="utf8"))
-                self.assertEqual(scene, saved)
+                assert_scene_equal(self, scene, saved)
         results = [plan(scene, World(scene, flag), False) for flag in (False, True)]
         self.assertEqual(*results)
         self.assertEqual(results[0][0], "ok")
